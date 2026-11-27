@@ -1,5 +1,3 @@
-# 0xam
-
 > Smart contract security researcher. I find the bug before it finds the treasury.
 
 Independent researcher working across audit competitions, private engagements, and live bug bounty programs. I focus on the structural soundness of DeFi — accounting math, oracle integrity, share-token mechanics, lending invariants, and the cross-contract interactions that turn a benign-looking write into a ledger break. Most of my time goes into protocols where mistakes are measured in eight or nine figures.
