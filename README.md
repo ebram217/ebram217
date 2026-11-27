@@ -70,15 +70,15 @@ Independent researcher working across audit competitions, private engagements, a
 
 ## Profiles
 
-[![Immunefi](https://img.shields.io/badge/Immunefi-eduebram-FF3D3D?style=for-the-badge)](https://immunefi.com/profile/eduebram)
-[![Sherlock](https://img.shields.io/badge/Sherlock-eduebram-1D5BFF?style=for-the-badge)](https://audits.sherlock.xyz/watson/eduebram)
+[![Immunefi](https://img.shields.io/badge/Immunefi-ebram217-FF3D3D?style=for-the-badge)](https://immunefi.com/profile/ebram217)
+[![Sherlock](https://img.shields.io/badge/Sherlock-ebram217-1D5BFF?style=for-the-badge)](https://audits.sherlock.xyz/watson/ebram217)
 [![Code4rena](https://img.shields.io/badge/Code4rena-0xam-9146FF?style=for-the-badge)](https://code4rena.com/@0xam)
 [![Cyfrin](https://img.shields.io/badge/Cyfrin-0xam-00C853?style=for-the-badge)](https://profiles.cyfrin.io/u/0xam)
-[![HackenProof](https://img.shields.io/badge/HackenProof-eduebram-FF6A00?style=for-the-badge)](https://hackenproof.com/hackers/eduebram)
-[![X](https://img.shields.io/badge/X-@eduebram-000000?style=for-the-badge)](https://x.com/eduebram)
+[![HackenProof](https://img.shields.io/badge/HackenProof-ebram217-FF6A00?style=for-the-badge)](https://hackenproof.com/hackers/ebram217)
+[![X](https://img.shields.io/badge/X-@ebram217-000000?style=for-the-badge)](https://x.com/ebram217)
 
 ## Currently
 
 Open to audit collaborations and retainer work. Especially keen on protocols pushing complex accounting, novel AMM curves, cross-chain messaging primitives, or anything where a single character can own the treasury.
 
-DMs open on X — [@eduebram](https://x.com/eduebram).
+DMs open on X — [@ebram217](https://x.com/ebram217).
